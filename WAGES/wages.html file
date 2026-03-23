@@ -1,0 +1,14 @@
+<!--Signe Mwenge 03/24/2026-->
+<!DOCTYPE HTML>
+<html lang="en">
+<title>My Java script weekly Earnings page</title>
+<meta charset="UTF-8">
+<!--External java script file-->
+<script src="wages.js"defer></script>
+</head>
+<body>
+<h1>Full amount of weekly earnings</h1>
+<p> If the hourly earnings is $20,and the employee worked 40hours,what will be the total amount?
+Earnings=("$20"*"40hours") the total amount shoul be $800<p/>
+<h4>No Overtime hours worked in This Earnings</h4>
+<section> there were not enough assignments to do and the weather conditios was pretty much bad </section>
